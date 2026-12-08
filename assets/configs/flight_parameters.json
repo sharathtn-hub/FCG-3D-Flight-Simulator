@@ -1,0 +1,18 @@
+{
+    "flight_model": {
+        "aircraft_name": "F-16 Falcon Low-Poly",
+        "empty_weight_kg": 9200,
+        "max_thrust_newtons": 79000,
+        "wing_area_sqm": 27.87,
+        "stall_speed_knots": 110,
+        "max_speed_knots": 800,
+        "roll_rate_deg_per_sec": 120,
+        "pitch_rate_deg_per_sec": 45,
+        "yaw_rate_deg_per_sec": 25
+    },
+    "avionics": {
+        "hud_color": "green",
+        "radar_range_km": 15.0,
+        "radar_sweep_rpm": 30.0
+    }
+}
